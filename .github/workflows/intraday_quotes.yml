@@ -1,0 +1,41 @@
+name: 盤中即時行情同步 (台灣 09:00/12:00/15:00/17:00)
+
+on:
+  schedule:
+    # 台灣時間週一至週五 09:00 / 12:00 / 15:00 / 17:00 = UTC 01 / 04 / 07 / 09
+    - cron: '0 1,4,7,9 * * 1-5'
+  workflow_dispatch:
+
+jobs:
+  intraday-quotes:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: write
+      pages: write
+      id-token: write
+    steps:
+      - name: 檢出專案程式碼
+        uses: actions/checkout@v4
+      - name: 設定 Python 環境
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
+          cache: 'pip'
+      - name: 安裝相依套件
+        run: |
+          python -m pip install --upgrade pip
+          pip install -r requirements.txt
+      - name: 抓取盤中行情並寫入 quotes/latest.json
+        run: python live_quotes/fetch_intraday.py
+      - name: Commit 並 Push 盤中行情
+        run: |
+          git config --local user.email "action@github.com"
+          git config --local user.name "GitHub Action Bot"
+          git add quotes/latest.json
+          git diff --quiet && git diff --staged --quiet || (git commit -m "auto: 盤中行情同步 [$(TZ=Asia/Taipei date +'%Y-%m-%d %H:%M')]" && git push)
+      - name: 部署至 GitHub Pages
+        uses: peaceiris/actions-gh-pages@v3
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_dir: ./
+          destination_dir: ./

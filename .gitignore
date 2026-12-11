@@ -12,17 +12,4 @@ bak/
 __pycache__/
 *.pyc
 
-# 忽略本地端其他不需發布至 Git 的檔案與目錄
-SNAPSHOTS/
-ai_engine/
-articles4blog/
-job_finder/
-md-reader/
-quotes/
-storage/
-generate_idiom_website.py
-generate_idioms.py
-generate_refrn_page.py
-idioms_data.json
-japan_news_broadcast.mp3
-tzj_p1_100.txt
+archive/

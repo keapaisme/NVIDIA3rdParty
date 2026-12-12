@@ -1,2 +1,3 @@
+# v1.2 - 2026-12-12 - 更新相依套件以支援 GitHub Actions 盤中即時行情
 pandas
 yfinance

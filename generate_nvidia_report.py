@@ -1,3 +1,5 @@
+# v1.4 - 2026-12-13 - 新增「零股操作群」篩選（曜越/迎廣/光寶科/台達電），卡片標示群組徽章與每股價格
+
 import json
 import os
 import sys
@@ -420,7 +422,8 @@ def build_report_html():
     news_json_str = json.dumps(news_citations, ensure_ascii=False)
     unlisted_json_str = json.dumps(unlisted_partners, ensure_ascii=False)
 
-    html_content = f"""<!DOCTYPE html>
+    html_content = f"""<!-- v1.4 - 2026-12-13 - 新增「零股操作群」篩選（曜越/迎廣/光寶科/台達電），卡片標示群組徽章與每股價格 -->
+<!DOCTYPE html>
 <html lang="zh-TW" class="dark">
 <head>
     <meta charset="UTF-8">
@@ -499,6 +502,7 @@ def build_report_html():
         }}
         .led.buy  {{ background: #22c55e; }}
         .led.sell {{ background: #ef4444; }}
+        .led.false {{ background: #475569; }} /* 逆勢假交叉：只提示、未採信為買賣訊號 */
         .led-day {{
             width: 14px; flex: none; text-align: center;
             font-size: 8px; line-height: 10px; color: #64748b; font-family: monospace;
@@ -671,6 +675,7 @@ def build_report_html():
                 <button class="filter-btn bg-slate-800 hover:bg-slate-700 text-slate-300 px-3 py-1.5 rounded-lg transition" onclick="filterStocks('AI 伺服器與系統代工')">AI 伺服器/代工</button>
                 <button class="filter-btn bg-slate-800 hover:bg-slate-700 text-slate-300 px-3 py-1.5 rounded-lg transition" onclick="filterStocks('機器人與邊緣 AI')">機器人/工業電腦</button>
                 <button class="filter-btn bg-slate-800 hover:bg-slate-700 text-slate-300 px-3 py-1.5 rounded-lg transition" onclick="filterStocks('電源、散熱與關鍵零組件')">電源/散熱/零組件</button>
+                <button class="filter-btn bg-slate-800 hover:bg-slate-700 text-slate-300 px-3 py-1.5 rounded-lg transition" onclick="filterStocks('ODD_LOT')">🪙 零股操作群 (4)</button>
                 <button class="filter-btn bg-slate-800 hover:bg-slate-700 text-slate-300 px-3 py-1.5 rounded-lg transition" onclick="filterStocks('顯卡、板卡與消費電子')">顯卡/AI PC</button>
             </div>
 
@@ -713,6 +718,11 @@ def build_report_html():
         const stockData = {stock_json_str};
         const newsData = {news_json_str};
         const unlistedData = {unlisted_json_str};
+
+        // 零股操作群：電源供應策略結論三檔（曜越＝兩段模式皆符、迎廣＝復職後買進最強、光寶科＝後段買進且流動性佳），
+        // 加台達電（電源龍頭，使用者指定納入；惟其 11/23→12/11 量價模式與前三檔不同，屬龍頭觀察而非策略訊號）。
+        // 虛擬分類：不改各股原產業分類（getStockCategory），僅在篩選時以此清單過濾，順序即結論排序。
+        const ODD_LOT_GROUP = ['曜越', '迎廣', '光寶科', '台達電'];
 
         let currentCategory = 'ALL';
         let multiChartInstance = null;
@@ -953,15 +963,22 @@ def build_report_html():
             return sum / k;
         }}
 
-        // 黃金交叉(MA5 上穿 MA20)=買點；死亡交叉(MA5 下穿 MA20)=賣點
+        // 黃金交叉(MA5 上穿 MA20)=買點；死亡交叉(MA5 下穿 MA20)=賣點 —— 定義不變、未對調。
+        // 但交叉本身只是「落後確認」：會漲一段後才亮買燈、跌一段後才亮賣燈。
+        // 2026-12 實證：大盤下跌段的短線反彈會觸發黃金交叉（如台積電 12/02 在 $2310 反彈高點亮買燈、
+        // 12/09 回落 $2120 亮賣燈），照單全收 14 筆平均 -5.9%，形同買高賣低。
+        // 故加趨勢過濾：只有交叉方向與 MA20 趨勢(近 5 日斜率)同向才採信為 buy/sell；
+        // 逆勢交叉降級為 'false'（灰燈、tooltip 明示假訊號），避免在下跌反彈段追買、上漲回檔段殺低。
         function detectSignals(prices) {{
             const out = {{}};
-            for (let i = 20; i < prices.length; i++) {{
+            for (let i = 24; i < prices.length; i++) {{
                 const m5 = movingAvg(prices, i, 5),  m20 = movingAvg(prices, i, 20);
                 const p5 = movingAvg(prices, i - 1, 5), p20 = movingAvg(prices, i - 1, 20);
-                if (m5 == null || m20 == null || p5 == null || p20 == null) continue;
-                if (p5 <= p20 && m5 > m20) out[i] = 'buy';
-                else if (p5 >= p20 && m5 < m20) out[i] = 'sell';
+                const m20_5dAgo = movingAvg(prices, i - 5, 20);
+                if (m5 == null || m20 == null || p5 == null || p20 == null || m20_5dAgo == null) continue;
+                const slope = m20 - m20_5dAgo; // MA20 近 5 日斜率：>0 上揚(多方趨勢) / <0 下彎(空方趨勢)
+                if (p5 <= p20 && m5 > m20) out[i] = slope > 0 ? 'buy' : 'false';
+                else if (p5 >= p20 && m5 < m20) out[i] = slope < 0 ? 'sell' : 'false';
             }}
             return out;
         }}
@@ -977,7 +994,8 @@ def build_report_html():
                 const kind = sig[i];
                 const dd = String(s.dates[i] || '').split('/')[1] || '';
                 days  += `<div class="led-day">${{kind ? dd : ''}}</div>`;
-                cells += `<div class="led ${{kind || ''}}" title="${{s.dates[i]}}${{kind === 'buy' ? ' 買點' : kind === 'sell' ? ' 賣點' : ''}}"></div>`;
+                const label = kind === 'buy' ? '買點（黃金交叉·MA20上揚）' : kind === 'sell' ? '賣點（死亡交叉·MA20下彎）' : kind === 'false' ? '假訊號（逆勢交叉·未採信）' : '';
+                cells += `<div class="led ${{kind || ''}}" title="${{s.dates[i]}}${{label ? ' ' + label : ''}} $${{s.prices[i]}}"></div>`;
             }}
             return `<div class="led-bar">${{days}}</div><div class="led-bar">${{cells}}</div>`;
         }}
@@ -1095,9 +1113,10 @@ def build_report_html():
                                     <p class="text-xs text-slate-300 leading-relaxed">${{item.news_summary}}</p>
                                     <p class="text-[11px] text-slate-500 mt-2 font-mono">角色：${{item.role}}</p>
                                     <div class="mt-3">
-                                        <div class="text-[11px] text-slate-500 mb-1">近 20 日買賣點訊號
+                                        <div class="text-[11px] text-slate-500 mb-1">近 20 日買賣點訊號（MA5×MA20 交叉，須與 MA20 趨勢同向才採信）
                                             <span class="text-emerald-400 ml-2">■</span> 買
                                             <span class="text-rose-400 ml-1">■</span> 賣
+                                            <span class="text-slate-500 ml-1">■</span> 假訊號（逆勢交叉·未採信，如下跌段反彈的黃金交叉）
                                         </div>
                                         ${{buildLedBar(s) || '<div class="text-[11px] text-slate-600">資料不足</div>'}}
                                     </div>
@@ -1173,7 +1192,9 @@ def build_report_html():
 
             let filteredKeys = Object.keys(stockData);
 
-            if (cat !== 'ALL') {{
+            if (cat === 'ODD_LOT') {{
+                filteredKeys = ODD_LOT_GROUP.filter(key => stockData[key]);
+            }} else if (cat !== 'ALL') {{
                 filteredKeys = filteredKeys.filter(key => {{
                     const s = stockData[key];
                     return getStockCategory(key) === cat;
@@ -1206,6 +1227,8 @@ def build_report_html():
                                     ${{name}}
                                 </h3>
                                 <div class="text-xs font-mono text-slate-400">${{s.symbol}}</div>
+                                ${{ODD_LOT_GROUP.includes(name) ? '<span class="inline-block mt-1 text-[10px] font-bold px-1.5 py-0.5 rounded bg-amber-500/20 text-amber-300 border border-amber-500/40">🪙 零股操作群</span>' : ''}}
+                                <div class="text-[11px] text-slate-500 mt-0.5">1 股約 $${{s.latest}}</div>
                             </div>
                             <div class="text-right">
                                 <div class="text-xl font-extrabold text-white">$${{s.latest}}</div>

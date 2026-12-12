@@ -1,3 +1,5 @@
+# v1.2 - 2026-12-12 - 整合 GitHub Actions 盤中即時行情，修復缺 requirements.txt 錯誤
+
 name: 定時更新 NVIDIA 台灣合作夥伴概念股報告
 
 on:

@@ -748,8 +748,9 @@ def build_report_html():
                 renderStockCards(currentCategory, v);
             }});
 
-            // 頁面開啟時自動同步即時行情 (方案二)
+            // 頁面開啟時自動同步即時行情，並每 5 分鐘輪詢一次最新盤中快照
             syncLiveQuotes();
+            setInterval(syncLiveQuotes, 5 * 60 * 1000);
         }});
 
         function renderLiveTicker() {{
@@ -809,11 +810,11 @@ def build_report_html():
         }}
 
         // ---------------------------------------------------------------
-        // 行情同步：讀取 Cloud Run 定時更新的 GCS latest.json
-        //   - Cloud Scheduler 每 1 分鐘觸發 Cloud Run 更新 JSON
-        //   - 靜態網頁只讀自己的 GCS 檔案，避開 CORS / Proxy / API 封鎖
+        // 行情同步：讀取 GitHub Actions 盤中定時更新的同站 quotes/latest.json
+        //   - 每週一至五 台灣 09:00 / 12:00 / 15:00 / 17:00 由 intraday workflow 更新
+        //   - 同站讀取避開 CORS 並與 Pages 同步發布（取代已停用的 Cloud Run/GCS，bucket 已不存在）
         // ---------------------------------------------------------------
-        const LIVE_QUOTES_JSON = "https://storage.googleapis.com/portfolio-kas-use-pi/quotes/latest.json";
+        const LIVE_QUOTES_JSON = "./quotes/latest.json";
 
         let isSyncing = false;   // 防止手機連點觸發多次下載
 
@@ -1418,8 +1419,7 @@ def main():
         print("⏭️  已指定 --no-fetch，使用既有 stock_data.json")
 
     build_report_html()
-    print("\n📌 提醒：本機檔案已更新，但線上版(GCS)不會自動同步，記得上傳：")
-    print("   gsutil -h 'Cache-Control:no-cache, max-age=0' cp nvidia_taiwan_partners_report.html gs://portfolio-kas-use-pi/")
+    print("\n📌 提醒：本機檔案已更新；推送至 GitHub 後由 Actions 自動部署至 GitHub Pages（盤中另由 intraday workflow 更新 quotes/latest.json）")
 
 if __name__ == "__main__":
     main()

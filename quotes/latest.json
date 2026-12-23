@@ -517,16 +517,16 @@
       "volume": 1687818.0
     },
     "SMCI": {
-      "change": -0.48,
-      "change_pct": -1.8147,
-      "market_date": "2026-12-22",
-      "market_time": "2026-12-22 15:55:00",
+      "change": 0.09,
+      "change_pct": 0.3403,
+      "market_date": "2026-12-23",
+      "market_time": "2026-12-23 09:45:00",
       "name": "美超微",
       "previous_close": 26.45,
-      "price": 25.97,
+      "price": 26.54,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "SMCI",
-      "volume": 17836528.0
+      "volume": 1959254.0
     }
   },
   "data_date": "2026-12-23",
@@ -1051,16 +1051,16 @@
       "volume": 1687818.0
     },
     "SMCI": {
-      "change": -0.48,
-      "change_pct": -1.8147,
-      "market_date": "2026-12-22",
-      "market_time": "2026-12-22 15:55:00",
+      "change": 0.09,
+      "change_pct": 0.3403,
+      "market_date": "2026-12-23",
+      "market_time": "2026-12-23 09:45:00",
       "name": "美超微",
       "previous_close": 26.45,
-      "price": 25.97,
+      "price": 26.54,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "SMCI",
-      "volume": 17836528.0
+      "volume": 1959254.0
     }
   },
   "source": "GitHub Actions intraday (yfinance), replaces Cloud Run/GCS",
@@ -1069,6 +1069,6 @@
     "target_count": 45,
     "updated_count": 44
   },
-  "updated_at_taipei": "2026-12-23 14:57:17",
-  "updated_at_utc": "2026-12-23T06:57:17+00:00"
+  "updated_at_taipei": "2026-12-23 22:45:18",
+  "updated_at_utc": "2026-12-23T14:45:18+00:00"
 }

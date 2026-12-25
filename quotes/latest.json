@@ -10,7 +10,7 @@
       "price": 216.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2301.TW",
-      "volume": 13238658.0
+      "volume": 12566526.0
     },
     "2303": {
       "change": 0.3,
@@ -22,7 +22,7 @@
       "price": 82.4,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2303.TW",
-      "volume": 41404675.0
+      "volume": 38960643.0
     },
     "2308": {
       "change": 55.0,
@@ -34,7 +34,7 @@
       "price": 1045.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2308.TW",
-      "volume": 8293787.0
+      "volume": 7940809.0
     },
     "2317": {
       "change": 4.0,
@@ -46,7 +46,7 @@
       "price": 223.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2317.TW",
-      "volume": 17607954.0
+      "volume": 17029859.0
     },
     "2324": {
       "change": 0.1,
@@ -58,7 +58,7 @@
       "price": 26.05,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2324.TW",
-      "volume": 13470272.0
+      "volume": 12817678.0
     },
     "2330": {
       "change": 60.0,
@@ -70,7 +70,7 @@
       "price": 2125.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2330.TW",
-      "volume": 11076028.0
+      "volume": 9896284.0
     },
     "2344": {
       "change": -1.3,
@@ -82,7 +82,7 @@
       "price": 98.7,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2344.TW",
-      "volume": 43457036.0
+      "volume": 40635104.0
     },
     "2353": {
       "change": 0.0,
@@ -94,7 +94,7 @@
       "price": 28.7,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2353.TW",
-      "volume": 5004560.0
+      "volume": 4895469.0
     },
     "2356": {
       "change": 0.35,
@@ -106,7 +106,7 @@
       "price": 40.15,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2356.TW",
-      "volume": 2439049.0
+      "volume": 2300932.0
     },
     "2359": {
       "change": 11.0,
@@ -118,7 +118,7 @@
       "price": 122.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2359.TW",
-      "volume": 15966483.0
+      "volume": 15086380.0
     },
     "2376": {
       "change": 6.0,
@@ -130,7 +130,7 @@
       "price": 242.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2376.TW",
-      "volume": 9281982.0
+      "volume": 9125497.0
     },
     "2377": {
       "change": 0.5,
@@ -142,7 +142,7 @@
       "price": 129.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2377.TW",
-      "volume": 1802586.0
+      "volume": 1710405.0
     },
     "2382": {
       "change": 1.5,
@@ -154,7 +154,7 @@
       "price": 291.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2382.TW",
-      "volume": 13049522.0
+      "volume": 12789654.0
     },
     "2395": {
       "change": -5.0,
@@ -166,7 +166,7 @@
       "price": 808.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2395.TW",
-      "volume": 4773345.0
+      "volume": 3092129.0
     },
     "2417": {
       "change": 0.05,
@@ -178,7 +178,7 @@
       "price": 31.3,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2417.TW",
-      "volume": 216257.0
+      "volume": 202875.0
     },
     "2449": {
       "change": -0.5,
@@ -190,7 +190,7 @@
       "price": 162.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2449.TW",
-      "volume": 11664240.0
+      "volume": 10754626.0
     },
     "2465": {
       "change": -1.5,
@@ -202,7 +202,7 @@
       "price": 93.1,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2465.TW",
-      "volume": 8901345.0
+      "volume": 4292526.0
     },
     "3030": {
       "change": 10.0,
@@ -214,7 +214,7 @@
       "price": 214.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3030.TW",
-      "volume": 1573495.0
+      "volume": 854916.0
     },
     "3037": {
       "change": 31.0,
@@ -226,7 +226,7 @@
       "price": 563.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3037.TW",
-      "volume": 29480342.0
+      "volume": 27969329.0
     },
     "3048": {
       "change": 0.2,
@@ -238,7 +238,7 @@
       "price": 42.05,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3048.TW",
-      "volume": 5143202.0
+      "volume": 1722538.0
     },
     "3088": {
       "change": 3.0,
@@ -250,7 +250,7 @@
       "price": 121.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3088.TWO",
-      "volume": 973586.0
+      "volume": 852493.0
     },
     "3231": {
       "change": 2.0,
@@ -262,7 +262,7 @@
       "price": 145.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3231.TW",
-      "volume": 12628888.0
+      "volume": 11964441.0
     },
     "3312": {
       "change": 0.0,
@@ -274,7 +274,7 @@
       "price": 33.65,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3312.TW",
-      "volume": 253144.0
+      "volume": 181778.0
     },
     "3515": {
       "change": 1.0,
@@ -286,7 +286,7 @@
       "price": 181.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3515.TW",
-      "volume": 127936.0
+      "volume": 101764.0
     },
     "3540": {
       "change": 0.35,
@@ -310,7 +310,7 @@
       "price": 73.6,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3706.TW",
-      "volume": 13325876.0
+      "volume": 12902588.0
     },
     "3711": {
       "change": 12.5,
@@ -322,7 +322,7 @@
       "price": 509.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3711.TW",
-      "volume": 11158562.0
+      "volume": 10037944.0
     },
     "4938": {
       "change": 1.2,
@@ -334,7 +334,7 @@
       "price": 84.3,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "4938.TW",
-      "volume": 1448352.0
+      "volume": 1415717.0
     },
     "5474": {
       "change": 1.5,
@@ -346,7 +346,7 @@
       "price": 154.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "5474.TWO",
-      "volume": 115447.0
+      "volume": 102447.0
     },
     "5484": {
       "change": 2.5,
@@ -358,7 +358,7 @@
       "price": 27.75,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "5484.TW",
-      "volume": 427597.0
+      "volume": 387496.0
     },
     "6117": {
       "change": 2.0,
@@ -370,7 +370,7 @@
       "price": 57.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6117.TW",
-      "volume": 547020.0
+      "volume": 294511.0
     },
     "6125": {
       "change": 0.7,
@@ -382,7 +382,7 @@
       "price": 36.3,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6125.TWO",
-      "volume": 751117.0
+      "volume": 250255.0
     },
     "6166": {
       "change": -1.0,
@@ -394,7 +394,7 @@
       "price": 129.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6166.TW",
-      "volume": 5390025.0
+      "volume": 3554223.0
     },
     "6206": {
       "change": -2.5,
@@ -406,7 +406,7 @@
       "price": 122.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6206.TW",
-      "volume": 1105756.0
+      "volume": 546357.0
     },
     "6245": {
       "change": -7.0,
@@ -418,7 +418,7 @@
       "price": 148.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6245.TWO",
-      "volume": 20111240.0
+      "volume": 18848513.0
     },
     "6275": {
       "change": -0.05,
@@ -454,7 +454,7 @@
       "price": 167.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6579.TW",
-      "volume": 1299789.0
+      "volume": 503420.0
     },
     "6669": {
       "change": 95.0,
@@ -466,7 +466,7 @@
       "price": 1640.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6669.TW",
-      "volume": 4737190.0
+      "volume": 4548814.0
     },
     "6922": {
       "change": 24.0,
@@ -478,7 +478,7 @@
       "price": 266.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6922.TWO",
-      "volume": 7713582.0
+      "volume": 1793254.0
     },
     "8210": {
       "change": 9.0,
@@ -490,7 +490,7 @@
       "price": 429.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "8210.TW",
-      "volume": 909883.0
+      "volume": 451522.0
     },
     "8234": {
       "change": 2.8,
@@ -502,7 +502,7 @@
       "price": 81.9,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "8234.TWO",
-      "volume": 15335499.0
+      "volume": 14022560.0
     },
     "9921": {
       "change": -2.1,
@@ -514,19 +514,19 @@
       "price": 92.6,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "9921.TW",
-      "volume": 1742236.0
+      "volume": 693945.0
     },
     "SMCI": {
-      "change": 0.585,
-      "change_pct": 2.135,
+      "change": 0.28,
+      "change_pct": 1.0219,
       "market_date": "2026-12-24",
-      "market_time": "2026-12-24 11:10:00",
+      "market_time": "2026-12-24 12:55:00",
       "name": "美超微",
       "previous_close": 27.4,
-      "price": 27.985,
+      "price": 27.68,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "SMCI",
-      "volume": 8076068.0
+      "volume": 13590080.0
     }
   },
   "data_date": "2026-12-24",
@@ -544,7 +544,7 @@
       "price": 216.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2301.TW",
-      "volume": 13238658.0
+      "volume": 12566526.0
     },
     "2303.TW": {
       "change": 0.3,
@@ -556,7 +556,7 @@
       "price": 82.4,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2303.TW",
-      "volume": 41404675.0
+      "volume": 38960643.0
     },
     "2308.TW": {
       "change": 55.0,
@@ -568,7 +568,7 @@
       "price": 1045.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2308.TW",
-      "volume": 8293787.0
+      "volume": 7940809.0
     },
     "2317.TW": {
       "change": 4.0,
@@ -580,7 +580,7 @@
       "price": 223.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2317.TW",
-      "volume": 17607954.0
+      "volume": 17029859.0
     },
     "2324.TW": {
       "change": 0.1,
@@ -592,7 +592,7 @@
       "price": 26.05,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2324.TW",
-      "volume": 13470272.0
+      "volume": 12817678.0
     },
     "2330.TW": {
       "change": 60.0,
@@ -604,7 +604,7 @@
       "price": 2125.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2330.TW",
-      "volume": 11076028.0
+      "volume": 9896284.0
     },
     "2344.TW": {
       "change": -1.3,
@@ -616,7 +616,7 @@
       "price": 98.7,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2344.TW",
-      "volume": 43457036.0
+      "volume": 40635104.0
     },
     "2353.TW": {
       "change": 0.0,
@@ -628,7 +628,7 @@
       "price": 28.7,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2353.TW",
-      "volume": 5004560.0
+      "volume": 4895469.0
     },
     "2356.TW": {
       "change": 0.35,
@@ -640,7 +640,7 @@
       "price": 40.15,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2356.TW",
-      "volume": 2439049.0
+      "volume": 2300932.0
     },
     "2359.TW": {
       "change": 11.0,
@@ -652,7 +652,7 @@
       "price": 122.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2359.TW",
-      "volume": 15966483.0
+      "volume": 15086380.0
     },
     "2376.TW": {
       "change": 6.0,
@@ -664,7 +664,7 @@
       "price": 242.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2376.TW",
-      "volume": 9281982.0
+      "volume": 9125497.0
     },
     "2377.TW": {
       "change": 0.5,
@@ -676,7 +676,7 @@
       "price": 129.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2377.TW",
-      "volume": 1802586.0
+      "volume": 1710405.0
     },
     "2382.TW": {
       "change": 1.5,
@@ -688,7 +688,7 @@
       "price": 291.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2382.TW",
-      "volume": 13049522.0
+      "volume": 12789654.0
     },
     "2395.TW": {
       "change": -5.0,
@@ -700,7 +700,7 @@
       "price": 808.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2395.TW",
-      "volume": 4773345.0
+      "volume": 3092129.0
     },
     "2417.TW": {
       "change": 0.05,
@@ -712,7 +712,7 @@
       "price": 31.3,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2417.TW",
-      "volume": 216257.0
+      "volume": 202875.0
     },
     "2449.TW": {
       "change": -0.5,
@@ -724,7 +724,7 @@
       "price": 162.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2449.TW",
-      "volume": 11664240.0
+      "volume": 10754626.0
     },
     "2465.TW": {
       "change": -1.5,
@@ -736,7 +736,7 @@
       "price": 93.1,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "2465.TW",
-      "volume": 8901345.0
+      "volume": 4292526.0
     },
     "3030.TW": {
       "change": 10.0,
@@ -748,7 +748,7 @@
       "price": 214.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3030.TW",
-      "volume": 1573495.0
+      "volume": 854916.0
     },
     "3037.TW": {
       "change": 31.0,
@@ -760,7 +760,7 @@
       "price": 563.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3037.TW",
-      "volume": 29480342.0
+      "volume": 27969329.0
     },
     "3048.TW": {
       "change": 0.2,
@@ -772,7 +772,7 @@
       "price": 42.05,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3048.TW",
-      "volume": 5143202.0
+      "volume": 1722538.0
     },
     "3088.TWO": {
       "change": 3.0,
@@ -784,7 +784,7 @@
       "price": 121.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3088.TWO",
-      "volume": 973586.0
+      "volume": 852493.0
     },
     "3231.TW": {
       "change": 2.0,
@@ -796,7 +796,7 @@
       "price": 145.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3231.TW",
-      "volume": 12628888.0
+      "volume": 11964441.0
     },
     "3312.TW": {
       "change": 0.0,
@@ -808,7 +808,7 @@
       "price": 33.65,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3312.TW",
-      "volume": 253144.0
+      "volume": 181778.0
     },
     "3515.TW": {
       "change": 1.0,
@@ -820,7 +820,7 @@
       "price": 181.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3515.TW",
-      "volume": 127936.0
+      "volume": 101764.0
     },
     "3540.TWO": {
       "change": 0.35,
@@ -844,7 +844,7 @@
       "price": 73.6,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3706.TW",
-      "volume": 13325876.0
+      "volume": 12902588.0
     },
     "3711.TW": {
       "change": 12.5,
@@ -856,7 +856,7 @@
       "price": 509.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "3711.TW",
-      "volume": 11158562.0
+      "volume": 10037944.0
     },
     "4938.TW": {
       "change": 1.2,
@@ -868,7 +868,7 @@
       "price": 84.3,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "4938.TW",
-      "volume": 1448352.0
+      "volume": 1415717.0
     },
     "5474.TWO": {
       "change": 1.5,
@@ -880,7 +880,7 @@
       "price": 154.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "5474.TWO",
-      "volume": 115447.0
+      "volume": 102447.0
     },
     "5484.TW": {
       "change": 2.5,
@@ -892,7 +892,7 @@
       "price": 27.75,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "5484.TW",
-      "volume": 427597.0
+      "volume": 387496.0
     },
     "6117.TW": {
       "change": 2.0,
@@ -904,7 +904,7 @@
       "price": 57.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6117.TW",
-      "volume": 547020.0
+      "volume": 294511.0
     },
     "6125.TWO": {
       "change": 0.7,
@@ -916,7 +916,7 @@
       "price": 36.3,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6125.TWO",
-      "volume": 751117.0
+      "volume": 250255.0
     },
     "6166.TW": {
       "change": -1.0,
@@ -928,7 +928,7 @@
       "price": 129.5,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6166.TW",
-      "volume": 5390025.0
+      "volume": 3554223.0
     },
     "6206.TW": {
       "change": -2.5,
@@ -940,7 +940,7 @@
       "price": 122.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6206.TW",
-      "volume": 1105756.0
+      "volume": 546357.0
     },
     "6245.TWO": {
       "change": -7.0,
@@ -952,7 +952,7 @@
       "price": 148.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6245.TWO",
-      "volume": 20111240.0
+      "volume": 18848513.0
     },
     "6275.TWO": {
       "change": -0.05,
@@ -988,7 +988,7 @@
       "price": 167.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6579.TW",
-      "volume": 1299789.0
+      "volume": 503420.0
     },
     "6669.TW": {
       "change": 95.0,
@@ -1000,7 +1000,7 @@
       "price": 1640.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6669.TW",
-      "volume": 4737190.0
+      "volume": 4548814.0
     },
     "6922.TWO": {
       "change": 24.0,
@@ -1012,7 +1012,7 @@
       "price": 266.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "6922.TWO",
-      "volume": 7713582.0
+      "volume": 1793254.0
     },
     "8210.TW": {
       "change": 9.0,
@@ -1024,7 +1024,7 @@
       "price": 429.0,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "8210.TW",
-      "volume": 909883.0
+      "volume": 451522.0
     },
     "8234.TWO": {
       "change": 2.8,
@@ -1036,7 +1036,7 @@
       "price": 81.9,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "8234.TWO",
-      "volume": 15335499.0
+      "volume": 14022560.0
     },
     "9921.TW": {
       "change": -2.1,
@@ -1048,19 +1048,19 @@
       "price": 92.6,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "9921.TW",
-      "volume": 1742236.0
+      "volume": 693945.0
     },
     "SMCI": {
-      "change": 0.585,
-      "change_pct": 2.135,
+      "change": 0.28,
+      "change_pct": 1.0219,
       "market_date": "2026-12-24",
-      "market_time": "2026-12-24 11:10:00",
+      "market_time": "2026-12-24 12:55:00",
       "name": "美超微",
       "previous_close": 27.4,
-      "price": 27.985,
+      "price": 27.68,
       "source": "Yahoo Finance (yfinance 5m + 1d)",
       "symbol": "SMCI",
-      "volume": 8076068.0
+      "volume": 13590080.0
     }
   },
   "source": "GitHub Actions intraday (yfinance), replaces Cloud Run/GCS",
@@ -1069,6 +1069,6 @@
     "target_count": 45,
     "updated_count": 44
   },
-  "updated_at_taipei": "2026-12-25 00:13:20",
-  "updated_at_utc": "2026-12-24T16:13:20+00:00"
+  "updated_at_taipei": "2026-12-25 15:29:47",
+  "updated_at_utc": "2026-12-25T07:29:47+00:00"
 }
